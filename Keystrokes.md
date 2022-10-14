@@ -1,4 +1,4 @@
-# Keystrokes
+# All
 
 | Keystroke      | Description |
 | ----------- | ----------- |
