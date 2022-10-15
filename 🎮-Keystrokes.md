@@ -19,6 +19,7 @@ The `<leader>` key is `<Space>`.
 | Keystroke      | Description |  Status |
 | ----------- | ----------- | ----------- |
 | `<leader>ff` | Lists files in your current working directory, respects .gitignore (find_files) | ✅ |
+| `<leader>fo` | Lists previously open files (oldfiles) | ✅ |
 | `<leader>fi` | Live fuzzy search inside of the currently open buffer (current_buffer_fuzzy_find) | ✅ |
 | `<leader>fb` | Lists open buffers in current Neovim instance (buffers) | ✅ |
 | `<leader>fw` | Search for a string in your current working directory and get results live as you type, respects .gitignore (live_grep) | ✅ |
