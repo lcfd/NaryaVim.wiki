@@ -7,4 +7,4 @@ Essential commands to know:
 
 - `K` in normal mode will open the preview of the linked document
 - `gd` (a.k.a. go definition) brings you to the linked document
-- `gr` (a.k.a. go references) shows you where the linked document that you are hovering is linked
+- `gr` (a.k.a. go references) shows you where the linked document that you are hovering over is linked
