@@ -4,15 +4,15 @@ The `<leader>` key is `<Space>`.
 
 | Keystroke      | Description | Status |
 | ----------- | ----------- | ----------- |
-| `<leader>aa` | Go to the start of the line  | ✅ |
-| `<leader>ee` |    Go to the end of the line    | ✅ |
+| `H` | Go to the start of the line  | ✅ |
+| `L` |    Go to the end of the line    | ✅ |
 | `<leader>1` | Toggles the current line using linewise comment | ✅ [Link](https://github.com/numToStr/Comment.nvim#-usage) | 
 | `<leader>2` | Toggles the current line using blockwise comment | 🤷‍♂️ |
-| `<leader>bc` | Close gracefully the current buffer | ✅ |
-| `<S-l>` | Go to the next buffer | ✅ |
-| `<S-h>` | Go to the previous buffer | ✅ |
+| `xx` | Close gracefully the current buffer | ✅ |
+| `m` | Go to the next buffer | ✅ |
+| `M` | Go to the previous buffer | ✅ |
 | `<leader>gg` | Open the Git panel (Neogit) | ✅ |
-| `<leader>df` | Format the current buffer | ✅ |
+| `ff` | Format the current buffer | ✅ |
 
 ## Telescope
 
