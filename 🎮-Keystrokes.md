@@ -2,17 +2,20 @@ The `<leader>` key is `<Space>`.
 
 ## Generic
 
-| Keystroke    | Description                                      |                           Status                           |
-| ------------ | ------------------------------------------------ | :--------------------------------------------------------: |
-| `H`          | Go to the start of the line (^)                  |                             ✅                             |
-| `L`          | Go to the end of the line ($)                    |                             ✅                             |
-| `<leader>1`  | Toggles the current line using linewise comment  | ✅ [Link](https://github.com/numToStr/Comment.nvim#-usage) |
-| `<leader>2`  | Toggles the current line using blockwise comment |                             🤷                             |
-| `xx`         | Close gracefully the current buffer              |                             ✅                             |
-| `m`          | Go to the next buffer                            |                             ✅                             |
-| `M`          | Go to the previous buffer                        |                             ✅                             |
-| `<leader>gg` | Open the Git panel (Neogit)                      |                             ✅                             |
-| `<leader>ff` | Format the current buffer                        |                             ✅                             |
+| Keystroke    | Description                                      | Status |
+| ------------ | ------------------------------------------------ | :----: |
+| `jj`         | Instert Mode -> Normal Mode                      |   ✅   |
+| `<C-j>`      | Save current buffer                              |   ✅   |
+| `H`          | Go to the start of the line (^)                  |   ✅   |
+| `L`          | Go to the end of the line ($)                    |   ✅   |
+| `<leader>1`  | Toggles the current line using linewise comment  |   ✅   |
+| `<leader>2`  | Toggles the current line using blockwise comment |   🤷   |
+| `xx`         | Close the current buffer                         |   ✅   |
+| `xa`         | Close all buffer apart the current one           |   ✅   |
+| `m`          | Go to the next buffer                            |   ✅   |
+| `M`          | Go to the previous buffer                        |   ✅   |
+| `<leader>gg` | Open the Git panel (Neogit)                      |   ✅   |
+| `<leader>ff` | Format the current buffer                        |   ✅   |
 
 ## Telescope
 
@@ -42,7 +45,7 @@ The `<leader>` key is `<Space>`.
 | `<leader>gc` | Lists git commits with diff preview, checkout action            |   ✅   |
 | `<leader>gs` | Lists current changes per file with diff preview and add action |   ✅   |
 
-### LSP
+## LSP
 
 | Keystroke    | Description                                 | Status |
 | ------------ | ------------------------------------------- | :----: |
@@ -59,11 +62,32 @@ The `<leader>` key is `<Space>`.
 | `gD`         | Go to declaration                           |   ✅   |
 | `<leader>D`  | Show type definition                        |   ✅   |
 
+## Diagnostic
+
+| Keystroke    | Description                                                                                        | Status |
+| ------------ | -------------------------------------------------------------------------------------------------- | :----: |
+| `<leader>lk` | Lists Diagnostics for all open buffers or a specific buffer. Use option bufnr=0 for current buffer |   ✅   |
+| `<leader>lj` | Diagnostic of element in hover                                                                     |   ✅   |
+| `[d`         | Go to previous error                                                                               |   ✅   |
+| `]d`         | Go to next error                                                                                   |   ✅   |
+
 ## neo-tree
 
 | Keystroke | Description          | Status |
 | --------- | -------------------- | :----: |
 | `\`       | Toggle the tree view |   ✅   |
+
+## Git (Neogit)
+
+| Keystroke    | Description        | Status |
+| ------------ | ------------------ | :----: |
+| `<leader>gg` | Open the Git panel |   ✅   |
+
+## Zen mode
+
+| Keystroke    | Description      | Status |
+| ------------ | ---------------- | :----: |
+| `<leader>zz` | Trigger zen mode |   ✅   |
 
 ## Legend
 
