@@ -37,7 +37,7 @@ The `<leader>` key is `<Space>`.
 | `<leader>fw` | Search for a string in your current working directory and get results live as you type, respects .gitignore (live_grep) |   ✅   |
 | `<leader>fg` | Searches for the string under your cursor in your current working directory (grep_string).                              |   ✅   |
 
-### Files
+### Projects
 
 | Keystroke    | Description                                                                           | Status |
 | ------------ | ------------------------------------------------------------------------------------- | :----: |
@@ -45,7 +45,7 @@ The `<leader>` key is `<Space>`.
 | `<C-a>`      | While list is open: Save the current folder in the list.                              |   ✅   |
 | `<C-l>`      | While list is open: Set the current work directory of Neovim to the selected project. |   ✅   |
 
-### Projects
+### Git
 
 | Keystroke    | Description                                                     | Status |
 | ------------ | --------------------------------------------------------------- | :----: |
