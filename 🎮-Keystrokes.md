@@ -69,6 +69,7 @@ The `<leader>` key is `<Space>`.
 | `<C-k>`      | Show signature documentation                |   ✅   |
 | `gD`         | Go to declaration                           |   ✅   |
 | `<leader>D`  | Show type definition                        |   ✅   |
+| `<C-a>`      | Trigger autocomplete                        |   ✅   |
 
 ## Diagnostic
 
