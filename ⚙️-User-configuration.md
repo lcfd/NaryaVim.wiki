@@ -19,7 +19,12 @@ return config
 
 ## Options
 
-Here is the list of supported options:
+Here are the supported options.
 
-* alpha_enabled (boolean)
-* neo_tree_enabled (boolean)
+### Enable/disable plugings
+
+| name | type |
+|---|---|
+| alpha_enabled | boolean |
+| neo_tree_enabled | boolean |
+| bufferline_enabled | boolean |
