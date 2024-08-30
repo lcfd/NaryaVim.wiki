@@ -1,3 +1,5 @@
+> Be careful, those shortcuts may be outdated. I've made a lot of changes to usability lately.
+
 The `<leader>` key is `<Space>`.
 
 ## Generic
