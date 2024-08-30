@@ -1,10 +1,12 @@
-Markdown is for me essential. That's why I added Marksman support.
+Markdown is essential for me. That's why I added Marksman support.
 
-Using the keys defined in [[🎮 Keystrokes]] you can benefit from Obsidian-like features.
+Using the keys defined in [[Keystrokes]] you can benefit from Obsidian-like features.
 Like fast navigation, autocompletion of paths, etc.
 
-Essential commands to know:
+A lot of sweet features are brought by [obsidian.nvim](https://github.com/epwalsh/obsidian.nvim).
+Make sure to configure your folder in the `lua/plugins/zettelkasten.lua` > `workspaces` option.
 
-- `K` in normal mode will open the preview of the linked document
-- `gd` (a.k.a. go definition) brings you to the linked document
-- `gr` (a.k.a. go references) shows you where the linked document that you are hovering over is linked
+## Essential commands to know
+
+- `MarkdownPreview` to edit your documents with a GitHub like preview
+
