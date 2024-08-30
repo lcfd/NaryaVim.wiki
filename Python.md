@@ -9,7 +9,8 @@ Remember, this distro is based on my (lcfd) personal needs.
 ### Remember to
 
 1. Create a local `virtual environment` for your project
-2. Activated it when working
+2. Install all the packages required (next section)
+3. Activated your `virtual environment` OR you can just open a Python file
 
 ### Install those packages in your local environment
 
