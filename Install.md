@@ -3,7 +3,19 @@
 ```sh
 # Install requirements
 brew install ripgrep cmake fzf gnu-sed
+```
 
+## Linux
+
+```sh
+sudo apt install build-essential
+```
+
+## For all
+
+In order to use treesitter you need to have available npm and pip.
+
+```sh
 # Clone the repository in the `nvim` config folder.
 git clone https://github.com/lcfd/NaryaVim ~/.config/nvim
 ```
