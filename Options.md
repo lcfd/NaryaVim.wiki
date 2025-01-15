@@ -1,4 +1,4 @@
-You have to create a new file: `/.config/nvim/config.lua`.
+You have to create a new file: `/.config/nvim/lua/options.lua`.
 This file is Git ignored and have must return specific content.
 
 ## Obsidian
