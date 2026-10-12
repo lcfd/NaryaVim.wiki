@@ -1,26 +1,45 @@
-You have to create a new file: `/.config/nvim/lua/options.lua`.
-This file is Git ignored and have must return specific content.
+Some settings depend on your machine, like where your notes live. They go in an **optional** file that git ignores:
 
-## Obsidian
-`OBSIDIAN_WORKSPACES` is the main reason the config file exists.
-They aren't mandatory but configuring specific folders improve significantly the workflow.
+```
+~/.config/nvim/lua/options.lua
+```
 
-## Full example of config
+NaryaVim works without it. When the file is missing, every feature falls back to a sensible default.
+
+## Obsidian workspaces
+
+`OBSIDIAN_WORKSPACES` is the list of vaults [obsidian.nvim](https://github.com/obsidian-nvim/obsidian.nvim) knows about. Without it, the folder of the current file is used as the workspace.
+
+## Full example
+
 ```lua
 local obsidian_workspaces = {
   {
-    name = "example1",
-    path = "~/my-workspace1",
+    name = "personal",
+    path = "~/notes/personal",
   },
   {
-    name = "example2",
-    path = "~/my-workspace2",
+    name = "work",
+    path = "~/notes/work",
   },
 }
 
 local M = {
-  OBSIDIAN_WORKSPACES = obsidian_workspaces
+  OBSIDIAN_WORKSPACES = obsidian_workspaces,
 }
 
 return M
 ```
+
+## Changing everything else
+
+Everything else is plain Lua, and you're encouraged to edit it:
+
+| To change… | Edit |
+| --- | --- |
+| Editor options | `lua/config/options.lua` |
+| Global keymaps | `lua/config/keymaps.lua` |
+| User commands | `lua/config/commands.lua` |
+| A plugin | its file in `lua/plugins/` |
+| Add a plugin | create a new file in `lua/plugins/`; lazy.nvim imports it automatically |
+| Remove a plugin | delete its spec (or set `enabled = false`) |
